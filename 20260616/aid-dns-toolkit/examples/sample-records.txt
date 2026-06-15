@@ -1,0 +1,23 @@
+# Sample AID v1 TXT records (one per line). Try them with:
+#   node src/cli.ts doctor "<line>"
+
+# Minimal valid MCP record
+v=aid1;u=https://api.example.com/mcp;p=mcp
+
+# Full record with auth, description, docs, key id
+v=aid1;u=https://api.example.com/mcp;p=mcp;a=pat;s=Example MCP Assistant;d=https://example.com/agent.json;k=key-2026-06
+
+# A2A agent
+v=aid1;u=https://api.example.com/a2a;p=a2a;a=oauth2_code;s=Concierge
+
+# Local (container) agent — non-https endpoint is allowed for proto=local
+v=aid1;u=docker:ghcr.io/acme/agent:1.4;p=local;s=Local Acme Agent
+
+# BAD: http endpoint for a remote proto (warning), unknown proto (warning)
+v=aid1;u=http://api.example.com/x;p=frobnicate
+
+# BAD: wrong version + missing uri (errors)
+v=aid2;p=mcp
+
+# BAD: leaks a secret into a public TXT record (doctor flags as error)
+v=aid1;u=https://api.example.com/mcp;p=mcp;a=apikey;s=key sk-ABCD1234ABCD1234ABCD

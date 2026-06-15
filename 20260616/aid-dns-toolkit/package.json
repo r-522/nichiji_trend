@@ -1,0 +1,36 @@
+{
+  "name": "aid-dns-toolkit",
+  "version": "1.0.0",
+  "description": "DNS-AID / AID (Agent Identity & Discovery) toolkit: generate, parse, validate and resolve AI-agent discovery records over DNS. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "aid": "src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "aid": "node src/cli.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "demo": "node src/cli.ts resolve example.com --proto mcp --zone examples/zone.json"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  },
+  "keywords": [
+    "dns-aid",
+    "aid",
+    "agent-discovery",
+    "ai-agents",
+    "mcp",
+    "a2a",
+    "dns",
+    "txt-record"
+  ],
+  "license": "MIT"
+}

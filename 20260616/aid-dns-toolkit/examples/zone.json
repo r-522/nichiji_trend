@@ -1,0 +1,14 @@
+{
+  "_agent.example.com": [
+    "v=aid1;u=https://api.example.com/a2a;p=a2a;a=oauth2_code;s=Example Concierge Agent;d=https://example.com/.well-known/agent.json"
+  ],
+  "_agent._mcp.example.com": [
+    "v=aid1;u=https://api.example.com/mcp;p=mcp;a=pat;s=Example MCP Assistant;i=urn:agent:example:assistant"
+  ],
+  "_agent.tools.dev": [
+    "v=aid1;u=https://mcp.tools.dev/sse;p=mcp;a=apikey;s=Tools.dev MCP Gateway"
+  ],
+  "_agent.locallab.test": [
+    "v=aid1;u=docker:ghcr.io/acme/agent:1.4;p=local;s=Local Acme Agent (container)"
+  ]
+}
