@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGPU Edge Scribe — private, on-device AI text studio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>🔒 WebGPU Edge Scribe</h1>
+        <p class="tagline">
+          A private AI writing studio that runs a quantized LLM
+          <strong>entirely in your browser</strong> via WebGPU. No server, no
+          API key — your text never leaves the device.
+        </p>
+      </header>
+
+      <section class="controls">
+        <div class="field">
+          <label for="task">Task</label>
+          <select id="task"></select>
+        </div>
+        <div class="field">
+          <label id="argLabel" for="arg" class="hidden"></label>
+          <input id="arg" type="text" class="hidden" />
+        </div>
+      </section>
+
+      <section class="io">
+        <label for="source">Your text</label>
+        <textarea
+          id="source"
+          rows="8"
+          placeholder="Paste an article, email, or paragraph here…"
+        ></textarea>
+
+        <button id="run">Run</button>
+
+        <label for="output">Result</label>
+        <pre id="output" aria-live="polite"></pre>
+      </section>
+
+      <section class="progress">
+        <div class="track"><div id="bar" class="fill"></div></div>
+        <div id="status" class="status">Initialising…</div>
+      </section>
+
+      <footer>
+        <p>
+          Powered by
+          <a href="https://github.com/mlc-ai/web-llm" target="_blank" rel="noreferrer"
+            >WebLLM</a
+          >
+          + WebGPU. First run downloads the model once, then caches it for offline
+          use. Without WebGPU the app falls back to a transparent mock engine.
+        </p>
+      </footer>
+    </main>
+
+    <script type="module" src="./dist/main.js"></script>
+  </body>
+</html>
