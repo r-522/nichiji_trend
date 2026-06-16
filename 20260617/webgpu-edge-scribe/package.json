@@ -1,0 +1,22 @@
+{
+  "name": "webgpu-edge-scribe",
+  "version": "1.0.0",
+  "description": "Privacy-first, fully in-browser AI text studio powered by WebLLM + WebGPU. All inference runs locally — no server, no data leaves the device.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch",
+    "test": "npm run build && node --test \"test/*.test.mjs\"",
+    "serve": "node serve.mjs"
+  },
+  "keywords": [
+    "webgpu",
+    "webllm",
+    "on-device",
+    "edge-ai",
+    "llm",
+    "privacy",
+    "typescript"
+  ],
+  "license": "MIT"
+}
