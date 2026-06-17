@@ -1,0 +1,28 @@
+{
+  "name": "a2a-mesh",
+  "version": "1.0.0",
+  "description": "A zero-dependency TypeScript implementation of the Agent2Agent (A2A) protocol: a mesh of specialist agents coordinated over HTTP + JSON-RPC 2.0.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "npm run build && node dist/src/demo.js",
+    "test": "npm run build && node --test dist/test/*.test.js"
+  },
+  "keywords": [
+    "a2a",
+    "agent2agent",
+    "ai-agents",
+    "json-rpc",
+    "agent-interoperability",
+    "multi-agent"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
