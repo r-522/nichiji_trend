@@ -1,0 +1,29 @@
+{
+  "name": "context-prism",
+  "version": "0.1.0",
+  "description": "A local-first Progressive Disclosure context engine for AGENTS.md + Agent Skills. Hands an AI agent the minimal slice of context it actually needs instead of dumping the whole knowledge base.",
+  "type": "module",
+  "bin": {
+    "prism": "dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prism": "node dist/src/cli.js",
+    "test": "tsc -p tsconfig.json && node --test \"dist/tests/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "context-engineering",
+    "progressive-disclosure",
+    "agents.md",
+    "agent-skills",
+    "mcp",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.0.0"
+  }
+}
