@@ -1,0 +1,23 @@
+{
+  "name": "context-forge",
+  "version": "1.0.0",
+  "description": "An offline, dependency-free agentic-RAG and context-engineering engine: hybrid retrieval (BM25 + dense), iterative plan/retrieve/critique loop, and token-budget context packing.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/index.ts",
+    "demo": "node --experimental-strip-types src/index.ts",
+    "test": "node --experimental-strip-types --test \"test/**/*.test.ts\""
+  },
+  "keywords": [
+    "agentic-rag",
+    "context-engineering",
+    "hybrid-retrieval",
+    "bm25",
+    "rrf",
+    "typescript"
+  ],
+  "license": "MIT"
+}
