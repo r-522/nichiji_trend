@@ -1,0 +1,66 @@
+{
+  "options": {
+    "budget": 220,
+    "reserveForResponse": 40
+  },
+  "items": [
+    {
+      "id": "sys",
+      "kind": "system",
+      "content": "You are a senior TypeScript engineer that reviews pull requests. Be concise, cite line numbers, and prefer standard-library solutions."
+    },
+    {
+      "id": "rule-style",
+      "kind": "instruction",
+      "content": "Never approve code that adds a new runtime dependency without justification."
+    },
+    {
+      "id": "tool-search",
+      "kind": "tool",
+      "content": "search_code(query: string): returns matching code locations across the repository.",
+      "priority": 5
+    },
+    {
+      "id": "tool-run-tests",
+      "kind": "tool",
+      "content": "run_tests(pattern?: string): executes the test suite and returns pass/fail output.",
+      "priority": 4
+    },
+    {
+      "id": "doc-spec",
+      "kind": "document",
+      "content": "Design spec: the compiler must pin the system prompt, dedupe retrieved chunks, pack by priority density, and reorder to mitigate lost-in-the-middle.",
+      "priority": 9
+    },
+    {
+      "id": "doc-dup",
+      "kind": "document",
+      "content": "Design spec: the compiler must pin the system prompt, dedupe retrieved chunks, pack by priority density, and reorder to mitigate lost-in-the-middle.",
+      "priority": 9
+    },
+    {
+      "id": "doc-bench",
+      "kind": "document",
+      "content": "Benchmark notes: lost-in-the-middle degradation is strongest around the 50% depth mark of the window for current frontier models.",
+      "priority": 7
+    },
+    {
+      "id": "hist-1",
+      "kind": "history",
+      "content": "User asked earlier why their RAG agent forgets facts placed in the middle of a long prompt.",
+      "priority": 2
+    },
+    {
+      "id": "hist-2",
+      "kind": "history",
+      "content": "Assistant previously explained that million-token windows still suffer attention scarcity.",
+      "priority": 1
+    },
+    {
+      "id": "doc-noise",
+      "kind": "document",
+      "content": "Unrelated marketing changelog entry about a UI color tweak that has nothing to do with the task at hand and merely consumes tokens.",
+      "priority": 1
+    }
+  ]
+}

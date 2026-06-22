@@ -1,0 +1,45 @@
+{
+  "name": "context-budget-compiler",
+  "version": "1.0.0",
+  "description": "Compile raw context items into an optimal, budget-constrained LLM context window — an executable take on context engineering / agent skills.",
+  "type": "module",
+  "bin": {
+    "ctx-compile": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "demo": "node --experimental-strip-types src/cli.ts examples/sample-context.json --budget 220 --reserve 40"
+  },
+  "keywords": [
+    "context-engineering",
+    "agent-skills",
+    "llm",
+    "context-window",
+    "token-budget",
+    "rag",
+    "lost-in-the-middle",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.0",
+    "typescript": "^6.0.0"
+  }
+}
