@@ -1,0 +1,28 @@
+{
+  "name": "mcp-cli-token-meter",
+  "version": "1.0.0",
+  "description": "Measure the context-token cost of exposing agent tools over an MCP channel vs a CLI channel.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/index.ts",
+    "json": "node --experimental-strip-types src/index.ts --json",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "cli",
+    "agent",
+    "harness",
+    "tokens",
+    "llm",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
