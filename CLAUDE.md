@@ -20,5 +20,7 @@
 | 20260527 | mcp-toolbox-server | Python | Model Context Protocol (MCP) / JSON-RPC 2.0 over stdio |
 | 20260528 | mlkem-hybrid-vault | Go | ポスト量子暗号 (PQC) / ML-KEM-768 (FIPS 203) + X25519 ハイブリッド鍵交換 |
 | 20260530 | rust-subagent-swarm | Rust | パラレル・サブエージェント・オーケストレーション / Rust-native AI agent runtime (Antigravity / Rig / AutoAgents 系) |
+| 20260626 | a2a-agent-mesh | TypeScript | A2A (Agent2Agent) プロトコル / エージェント間協調 (JSON-RPC 2.0 over HTTP・SSE, Agent Card, Task ライフサイクル) |
 
-> **次回の言語選定メモ**: 直近（20260530）の使用言語は **Rust**。翌日は Rust 以外の言語を選定すること。
+> **次回の言語選定メモ**: 直近（20260626）の使用言語は **TypeScript**。翌日は TypeScript 以外の言語を選定すること。
+> （これまでの使用言語: Python / Go / Rust / TypeScript）
