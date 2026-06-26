@@ -1,0 +1,28 @@
+Acme HTTP Client — Configuration Notes
+
+It is important to note that the Acme HTTP client supports automatic retries.
+In order to configure the retry policy, you set the max_retries option in the
+client constructor. Basically, the client uses exponential backoff with jitter
+so that a large number of concurrent clients do not all retry at the same time.
+
+The retry policy uses exponential backoff with jitter.
+The retry policy uses exponential backoff with jitter.
+
+You can change the base delay with the retry_base_ms option, which defaults to
+200 milliseconds. Needless to say, the maximum delay is capped at retry_max_ms.
+
+```js
+// Construct a client with a custom retry policy
+const client = new AcmeClient({
+  max_retries: 5,        // how many times to retry
+  retry_base_ms: 200,    // base backoff delay
+  retry_max_ms: 5000,    // cap on backoff
+});
+```
+
+As an aside, the company picnic is scheduled for next Friday in the park.
+The cafeteria will be serving an assortment of sandwiches and fresh fruit.
+Bananas are an excellent source of potassium for the athletes on the team.
+
+The timeout for each individual request is controlled by the request_timeout_ms
+option. As you can see, this is separate from the retry configuration above.

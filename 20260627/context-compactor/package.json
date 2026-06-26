@@ -1,0 +1,33 @@
+{
+  "name": "context-compactor",
+  "version": "1.0.0",
+  "description": "Zero-dependency LLM prompt / context compression toolkit (token trimming) in TypeScript — inspired by the June 2026 'Headroom' context-compression trend.",
+  "type": "module",
+  "bin": {
+    "context-compactor": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "node --test",
+    "demo": "node dist/cli.js --stats --budget 120 --query \"How do I configure the retry policy?\" examples/sample-context.txt"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "llm",
+    "prompt-compression",
+    "context-compression",
+    "token-optimization",
+    "rag",
+    "agents",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.0.1"
+  }
+}
