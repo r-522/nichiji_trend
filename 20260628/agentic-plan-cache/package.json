@@ -1,0 +1,27 @@
+{
+  "name": "agentic-plan-cache",
+  "version": "1.0.0",
+  "description": "Agentic Plan Caching (APC): test-time plan-template cache for fast & cost-efficient LLM agents. Zero-dependency TypeScript implementation.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "npm run build && node dist/examples/demo.js",
+    "test": "npm run build && node --test \"dist/test/**/*.test.js\""
+  },
+  "keywords": [
+    "agentic-ai",
+    "llm",
+    "plan-caching",
+    "semantic-cache",
+    "agents",
+    "cost-optimization",
+    "latency"
+  ],
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}
