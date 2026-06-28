@@ -1,0 +1,32 @@
+{
+  "name": "codeact-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A minimal code-as-action (CodeAct) agent runtime in TypeScript: the agent acts by writing & executing JavaScript in a persistent sandbox instead of emitting JSON tool calls.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "demo": "node src/index.ts",
+    "example": "node examples/research-task.ts",
+    "test": "node --test",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit false --outDir dist"
+  },
+  "keywords": [
+    "agent",
+    "codeact",
+    "code-as-action",
+    "llm",
+    "smolagents",
+    "sandbox",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.0",
+    "typescript": "^6.0.0"
+  }
+}
