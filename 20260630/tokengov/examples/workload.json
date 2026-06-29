@@ -1,0 +1,16 @@
+{
+  "principals": [
+    { "name": "platform-team", "monthlyBudgetUsd": 20 },
+    { "name": "growth-team", "monthlyBudgetUsd": 8 }
+  ],
+  "requests": [
+    { "taskId": "p-101", "principal": "platform-team", "prompt": "Translate the onboarding email to Japanese.", "accepted": true },
+    { "taskId": "p-102", "principal": "platform-team", "prompt": "Summarize this incident postmortem into 5 bullet points.", "accepted": true },
+    { "taskId": "p-103", "principal": "platform-team", "prompt": "Architect a migration from the monolith's session store to a distributed cache and reason about the consistency trade-offs.", "difficultyHint": 0.9, "accepted": true },
+    { "taskId": "p-104", "principal": "platform-team", "prompt": "Debug the root cause of the intermittent deadlock in the order pipeline.", "requiresTools": true, "accepted": false },
+    { "taskId": "g-201", "principal": "growth-team", "prompt": "Capitalize this product name.", "accepted": true },
+    { "taskId": "g-202", "principal": "growth-team", "prompt": "List 10 subject-line variants for the launch email.", "accepted": true },
+    { "taskId": "g-203", "principal": "growth-team", "prompt": "Classify these 3 support tickets by sentiment.", "accepted": true },
+    { "taskId": "g-204", "principal": "growth-team", "prompt": "Format this CSV as a markdown table.", "minTier": "frontier", "accepted": false }
+  ]
+}
