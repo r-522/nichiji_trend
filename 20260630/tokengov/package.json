@@ -1,0 +1,22 @@
+{
+  "name": "tokengov",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An LLM token-cost governance gateway: complexity-based model routing, hard per-principal budgets, and cost-per-accepted-task accounting — a practical answer to 2026 'tokenmaxxing'.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "demo": "node --experimental-strip-types src/cli.ts examples/workload.json",
+    "test": "node --experimental-strip-types --test tests/tokengov.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["llm", "cost-governance", "tokenmaxxing", "model-routing", "finops", "ai-gateway"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
