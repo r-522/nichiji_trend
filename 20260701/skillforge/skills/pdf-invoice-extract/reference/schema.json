@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ExtractedInvoice",
+  "type": "object",
+  "required": ["vendor", "total", "lineItems"],
+  "properties": {
+    "vendor": { "type": "string" },
+    "invoiceNumber": { "type": "string" },
+    "issueDate": { "type": "string", "format": "date" },
+    "dueDate": { "type": "string", "format": "date" },
+    "currency": { "type": "string" },
+    "total": { "type": "number" },
+    "lineItems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["description", "quantity", "unitPrice", "amount"],
+        "properties": {
+          "description": { "type": "string" },
+          "quantity": { "type": "number" },
+          "unitPrice": { "type": "number" },
+          "amount": { "type": "number" }
+        }
+      }
+    },
+    "warnings": { "type": "array", "items": { "type": "string" } }
+  }
+}
