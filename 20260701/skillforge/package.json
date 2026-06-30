@@ -1,0 +1,27 @@
+{
+  "name": "skillforge",
+  "version": "1.0.0",
+  "description": "A zero-dependency TypeScript runtime & CLI for the SKILL.md open standard, implementing progressive disclosure (Discovery / Activation / Execution) for AI Agent Skills.",
+  "type": "module",
+  "bin": {
+    "skillforge": "src/cli.ts"
+  },
+  "scripts": {
+    "cli": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "demo": "node --experimental-strip-types src/cli.ts search \"extract text from a pdf invoice\" --dir skills"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "keywords": [
+    "agent-skills",
+    "SKILL.md",
+    "progressive-disclosure",
+    "ai-agents",
+    "mcp",
+    "typescript"
+  ],
+  "license": "MIT",
+  "dependencies": {}
+}
