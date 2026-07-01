@@ -1,0 +1,15 @@
+{
+  "name": "webmcp-taskboard",
+  "version": "1.0.0",
+  "description": "An agent-ready task board that publishes its actions to AI agents via the WebMCP navigator.modelContext API. Zero dependencies.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/harness.mjs"
+  },
+  "keywords": ["webmcp", "navigator.modelContext", "ai-agents", "agentic-web", "w3c", "mcp"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

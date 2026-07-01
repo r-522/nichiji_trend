@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WebMCP Task Board — agent-ready web app</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>🧩 WebMCP Task Board</h1>
+      <p class="sub">
+        A web page that publishes its actions as
+        <code>navigator.modelContext</code> tools — so an AI agent can drive it
+        without scraping the DOM.
+      </p>
+      <p id="mcp-status" class="badge">checking WebMCP…</p>
+    </header>
+
+    <main class="layout">
+      <!-- Human-facing task board -->
+      <section class="panel">
+        <h2>Board</h2>
+        <form id="add-form" class="add-form">
+          <input id="title" name="title" placeholder="Add a task…" autocomplete="off" />
+          <select id="priority" name="priority">
+            <option value="low">low</option>
+            <option value="medium" selected>medium</option>
+            <option value="high">high</option>
+          </select>
+          <button type="submit">Add</button>
+        </form>
+
+        <div class="filters">
+          <label>Status
+            <select id="filter-status">
+              <option value="">all</option>
+              <option value="todo">todo</option>
+              <option value="done">done</option>
+            </select>
+          </label>
+          <span id="summary" class="summary"></span>
+        </div>
+
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+
+      <!-- Simulated AI agent that talks ONLY through WebMCP -->
+      <section class="panel agent">
+        <h2>AI Agent (via WebMCP)</h2>
+        <p class="hint">
+          This panel is a stand-in for a browser agent (Gemini / Claude). It has
+          no direct access to the board — it can only
+          <code>listTools()</code> and <code>callTool()</code>. Try:
+          <em>“add prepare launch slides with high priority”</em>,
+          <em>“mark #1 done”</em>, <em>“what's the status?”</em>.
+        </p>
+
+        <details class="tools">
+          <summary>Discovered tools (<span id="tool-count">0</span>)</summary>
+          <ul id="tool-list"></ul>
+        </details>
+
+        <div id="transcript" class="transcript"></div>
+
+        <form id="agent-form" class="agent-form">
+          <input id="agent-input" placeholder="Tell the agent what to do…" autocomplete="off" />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>Trend: WebMCP (W3C) · 2026-07-02 (JST)</span>
+      <span>Language: JavaScript (ES Modules) · zero dependencies</span>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
