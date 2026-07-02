@@ -1,0 +1,28 @@
+{
+  "name": "a2a-agent-mesh",
+  "version": "1.0.0",
+  "description": "A zero-dependency TypeScript implementation of the Agent2Agent (A2A) protocol: Agent Cards, JSON-RPC 2.0 tasks, SSE streaming, and agent-to-agent delegation.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "demo": "node src/examples/demo.ts",
+    "serve": "node src/examples/serve.ts",
+    "test": "node --test test/**/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "a2a",
+    "agent2agent",
+    "ai-agents",
+    "multi-agent",
+    "json-rpc",
+    "protocol",
+    "interoperability"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
