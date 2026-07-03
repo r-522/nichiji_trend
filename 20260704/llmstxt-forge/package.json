@@ -1,0 +1,49 @@
+{
+  "name": "llmstxt-forge",
+  "version": "0.1.0",
+  "description": "Parse, lint, generate and Agentic-Browsing-audit llms.txt files — the machine-readable site map for AI agents.",
+  "type": "module",
+  "bin": {
+    "llmstxt-forge": "dist/src/cli.js"
+  },
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist/src",
+    "src",
+    "examples",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "lint:self": "node dist/src/cli.js lint examples/llms.txt",
+    "demo": "node dist/src/cli.js lint examples/bad-llms.txt || true"
+  },
+  "keywords": [
+    "llms.txt",
+    "agentic-browsing",
+    "lighthouse",
+    "ai-agents",
+    "llm",
+    "seo",
+    "context-engineering",
+    "generative-engine-optimization"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.6.0"
+  }
+}

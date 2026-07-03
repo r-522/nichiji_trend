@@ -1,0 +1,26 @@
+# llmstxt-forge
+
+> A zero-dependency TypeScript toolkit to parse, lint, generate and audit llms.txt files for the Agentic Browsing era.
+
+llmstxt-forge helps site owners publish a machine-readable map of their site so
+AI agents (Claude, Cursor, Copilot, Cline, Windsurf, Aider) can navigate it
+without scraping. It mirrors the checks in Google Lighthouse 13.3's new
+"Agentic Browsing" audit category.
+
+## Docs
+
+- [Quickstart](https://example.com/docs/quickstart): Install and lint your first file in under a minute
+- [CLI reference](https://example.com/docs/cli): Every command and flag for the `llmstxt-forge` binary
+- [Spec notes](https://example.com/docs/spec): How the parser maps to the llms.txt specification
+- [Audit checks](https://example.com/docs/audit): What each Agentic Browsing check verifies
+
+## API
+
+- [parse()](https://example.com/api/parse): Turn source text into a structured document
+- [lint()](https://example.com/api/lint): Validate a document and get coded diagnostics
+- [generate()](https://example.com/api/generate): Emit a canonical llms.txt from a spec object
+
+## Optional
+
+- [Changelog](https://example.com/changelog): Release history
+- [Design notes](https://example.com/design): Background on why the tool weighs warnings as half a pass

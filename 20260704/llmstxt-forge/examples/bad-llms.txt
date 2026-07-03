@@ -1,0 +1,14 @@
+Some intro text without a title heading.
+
+## Docs
+
+- [Quickstart](/docs/quickstart)
+- [Guide](http://example.com/guide): An insecure link
+- [Dup](https://example.com/x): first
+- [Dup again](https://example.com/x): duplicate url
+
+### Too Deep
+
+- [Nested](https://example.com/nested): headings deeper than H2 are not allowed
+
+## Empty Section

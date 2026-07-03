@@ -1,0 +1,26 @@
+{
+  "title": "Acme Platform",
+  "summary": "APIs and guides for building on the Acme developer platform.",
+  "info": [
+    "Acme is a payments platform. This file lists the resources an AI agent needs to integrate with us."
+  ],
+  "sections": [
+    {
+      "name": "Docs",
+      "links": [
+        { "title": "Quickstart", "url": "https://acme.dev/docs/quickstart", "description": "Create your first charge in 5 minutes" },
+        { "title": "Authentication", "url": "https://acme.dev/docs/auth", "description": "API keys and OAuth" }
+      ]
+    },
+    {
+      "name": "API Reference",
+      "links": [
+        { "title": "Charges", "url": "https://acme.dev/api/charges", "description": "Create and manage charges" },
+        { "title": "Webhooks", "url": "https://acme.dev/api/webhooks", "description": "Subscribe to events" }
+      ]
+    }
+  ],
+  "optional": [
+    { "title": "Changelog", "url": "https://acme.dev/changelog", "description": "API release history" }
+  ]
+}
