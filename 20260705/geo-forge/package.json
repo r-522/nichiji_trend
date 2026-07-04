@@ -1,0 +1,31 @@
+{
+  "name": "geo-forge",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI for the llms.txt spec and Generative Engine Optimization (GEO) content scoring.",
+  "type": "module",
+  "bin": {
+    "geo-forge": "dist/src/cli.js"
+  },
+  "main": "dist/src/cli.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/cli.js",
+    "test": "node dist/test/run.js",
+    "demo": "node dist/src/cli.js generate examples/sample-site --base-url https://acme.dev --name 'Acme Docs' --full"
+  },
+  "keywords": [
+    "llms.txt",
+    "GEO",
+    "generative-engine-optimization",
+    "AI-search",
+    "AEO",
+    "llmstxt"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.0"
+  }
+}
