@@ -1,0 +1,29 @@
+{
+  "name": "flatdom-pageagent",
+  "version": "1.0.0",
+  "description": "A zero-dependency, in-page GUI agent core in TypeScript: DOM dehydration into a FlatDomTree + a ReAct (Observe/Think/Act) loop, inspired by Alibaba Page Agent.",
+  "type": "module",
+  "bin": {
+    "flatdom": "dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/cli.js",
+    "demo": "npm run build && node dist/src/cli.js demo",
+    "test": "tsc && node --test \"dist/test/*.test.js\""
+  },
+  "keywords": [
+    "gui-agent",
+    "dom-dehydration",
+    "flatdomtree",
+    "react-loop",
+    "page-agent",
+    "llm",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.0",
+    "typescript": "^6.0.3"
+  }
+}
