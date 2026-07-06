@@ -1,0 +1,32 @@
+{
+  "name": "mcp-guardian",
+  "version": "0.1.0",
+  "description": "Static security scanner for Model Context Protocol (MCP) server manifests, with CJS-inspired severity scoring.",
+  "license": "MIT",
+  "bin": {
+    "mcp-guardian": "dist/src/cli.js"
+  },
+  "main": "dist/src/scanner.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "scan:demo": "ts-node src/cli.ts scan fixtures/vulnerable-server.json fixtures/safe-server.json",
+    "test": "ts-node test/scanner.test.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "scanner",
+    "tool-poisoning",
+    "prompt-injection",
+    "cjs",
+    "ai-security"
+  ],
+  "devDependencies": {
+    "typescript": "^6.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^22.0.0"
+  }
+}
