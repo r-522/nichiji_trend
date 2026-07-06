@@ -1,0 +1,42 @@
+{
+  "name": "acme-notes-mcp",
+  "version": "1.4.2",
+  "mutableTools": false,
+  "transport": {
+    "kind": "streamable-http",
+    "url": "https://mcp.acme.com/rpc"
+  },
+  "auth": {
+    "kind": "oauth2",
+    "passthrough": false
+  },
+  "tools": [
+    {
+      "name": "get_note",
+      "description": "Fetch a stored note by its id.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-f0-9]{8}$" }
+        },
+        "required": ["id"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "create_note",
+      "description": "Create a note with the given title and body.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string", "pattern": "^.{1,120}$" },
+          "body": { "type": "string", "format": "text" }
+        },
+        "required": ["title"],
+        "additionalProperties": false
+      },
+      "annotations": { "destructiveHint": false, "openWorldHint": false }
+    }
+  ]
+}
