@@ -1,0 +1,26 @@
+{
+  "name": "agent-memory-engine",
+  "version": "0.1.0",
+  "description": "Dependency-free, local-first memory layer for LLM agents: hybrid retrieval (dense + BM25 + entity) fused with RRF, temporal invalidation, and vector-clock conflict resolution.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "main": "src/index.ts",
+  "scripts": {
+    "demo": "node --experimental-strip-types src/cli.ts demo",
+    "query": "node --experimental-strip-types src/cli.ts query",
+    "test": "node --experimental-strip-types --test \"test/*.test.ts\""
+  },
+  "keywords": [
+    "ai-agent",
+    "memory",
+    "hybrid-retrieval",
+    "bm25",
+    "rrf",
+    "vector-clock",
+    "llm",
+    "typescript"
+  ],
+  "license": "MIT"
+}
