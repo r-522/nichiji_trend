@@ -1,0 +1,27 @@
+{
+  "name": "a2a-agent-mesh",
+  "version": "1.0.0",
+  "description": "A dependency-free TypeScript implementation of the A2A (Agent2Agent) protocol with a multi-agent orchestration demo.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "demo": "node --experimental-strip-types src/demo.ts",
+    "test": "node --experimental-strip-types --test test/protocol.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "a2a",
+    "agent2agent",
+    "ai-agents",
+    "jsonrpc",
+    "interoperability",
+    "protocol"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^5.6.0"
+  }
+}
