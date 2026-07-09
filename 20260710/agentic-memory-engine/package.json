@@ -1,0 +1,30 @@
+{
+  "name": "agentic-memory-engine",
+  "version": "0.1.0",
+  "description": "A local, offline, tiered memory engine for AI agents — hybrid (lexical + vector) retrieval, context-window budgeting, and a sleep-inspired consolidation cycle. Inspired by the July 2026 agent-memory wave (Oracle AI Agent Memory hybrid search, Huawei openJiuwen AutoGenetic Memory).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "npm run build && node dist/demo/demo.js",
+    "test": "npm run build && node --test \"dist/test/**/*.test.js\"",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "ai-agents",
+    "agent-memory",
+    "context-engineering",
+    "hybrid-search",
+    "bm25",
+    "vector-search",
+    "rrf",
+    "memory-consolidation"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^5.5.0"
+  }
+}
