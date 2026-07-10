@@ -1,0 +1,30 @@
+{
+  "name": "crdt-sync-engine",
+  "version": "1.0.0",
+  "description": "A dependency-free, local-first CRDT sync engine in TypeScript: HLC timestamps, operation-based CRDTs (LWW-Map, OR-Set, PN-Counter) over causal broadcast, version-vector anti-entropy sync, and an offline-first collaborative todo demo.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/examples/collab-todo.js",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "crdt",
+    "local-first",
+    "sync-engine",
+    "offline-first",
+    "conflict-free",
+    "hlc",
+    "version-vector",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^5.9.3"
+  }
+}
